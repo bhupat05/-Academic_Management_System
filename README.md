@@ -85,7 +85,7 @@ src/
 ### 2️⃣ Clone the Repo
 
 bash
-git clone <your-new-repository-url>
+git clone https://github.com/bhupat05/-Academic_Management_System.git
 cd AI-Based-Academic-Management-System
 
 
